@@ -123,7 +123,7 @@ export function ControlHubScreen({
   return (
     <View style={styles.screen}>
       {chrome.renderHeader({
-        title: 'SwipeBack Studio',
+        title: '小右 · Righty',
         subtitle: `UI 壳层: ${chrome.displayName}`,
         canGoBack: false,
         rightAccessory: (
@@ -141,7 +141,7 @@ export function ControlHubScreen({
         showsVerticalScrollIndicator={false}
       >
         <View style={styles.heroCard}>
-          <Text style={styles.heroTitle}>双平台兼容侧滑返回框架 · 验收台</Text>
+          <Text style={styles.heroTitle}>小右 (Righty) · 双平台侧滑返回验收台</Text>
           <Text style={styles.heroBody}>
             运行环境：
             <Text style={styles.heroStrong}>

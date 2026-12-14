@@ -26,6 +26,6 @@ try {
 }
 
 $apkSource = Join-Path $PSScriptRoot "android\app\build\outputs\apk\release\app-release.apk"
-$apkTarget = Join-Path $PSScriptRoot "SwipeBack-Studio-android.apk"
+$apkTarget = Join-Path $PSScriptRoot "Righty-android.apk"
 Copy-Item -Force $apkSource $apkTarget
 Write-Host "APK built successfully: $apkTarget" -ForegroundColor Green

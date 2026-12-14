@@ -1,17 +1,24 @@
 {
   "expo": {
-    "name": "SwipeBack Studio",
-    "slug": "swipe-back-studio",
+    "name": "Righty",
+    "slug": "righty",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
+    "locales": {
+      "en": "./locales/en.json",
+      "zh-Hans": "./locales/zh-Hans.json"
+    },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.swipeback.studio"
+      "bundleIdentifier": "com.righty.app",
+      "infoPlist": {
+        "CFBundleAllowMixedLocalizations": true
+      }
     },
     "android": {
-      "package": "com.swipeback.studio",
+      "package": "com.righty.app",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",

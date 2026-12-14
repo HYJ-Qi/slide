@@ -25,7 +25,7 @@ function StudioShell() {
     () =>
       new ManagedStackAdapter({
         name: 'control-hub',
-        title: 'SwipeBack Studio',
+        title: '小右 · Righty',
       }),
     []
   );

@@ -1,0 +1,9 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Righty",
+    "CFBundleName": "Righty"
+  },
+  "android": {
+    "app_name": "Righty"
+  }
+}

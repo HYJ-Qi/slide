@@ -70,7 +70,7 @@ jobs:
             DEVELOPMENT_TEAM="" \
             build
 
-      - name: Ad-hoc sign & package SwipeBack-Studio-ios-unsigned.ipa
+      - name: Ad-hoc sign & package Righty-ios-unsigned.ipa
         run: |
           set -euo pipefail
           APP_PATH=$(ls -d ios/build/Build/Products/*-iphoneos/*.app | head -n 1)
@@ -79,15 +79,15 @@ jobs:
           echo "Checking binary encryption status (cryptid should be absent or 0):"
           otool -l "$APP_PATH/$BIN_NAME" | grep -A 4 LC_ENCRYPTION_INFO || echo "No LC_ENCRYPTION_INFO (unencrypted)"
           codesign --force --deep --sign - "$APP_PATH"
-          rm -rf Payload SwipeBack-Studio-ios-unsigned.ipa
+          rm -rf Payload Righty-ios-unsigned.ipa
           mkdir -p Payload
           cp -R "$APP_PATH" Payload/
-          zip -qry SwipeBack-Studio-ios-unsigned.ipa Payload
-          ls -lh SwipeBack-Studio-ios-unsigned.ipa
+          zip -qry Righty-ios-unsigned.ipa Payload
+          ls -lh Righty-ios-unsigned.ipa
 
       - name: Upload unsigned IPA artifact
         uses: actions/upload-artifact@v4
         with:
-          name: SwipeBack-Studio-ios-unsigned-ipa
-          path: SwipeBack-Studio-ios-unsigned.ipa
+          name: Righty-ios-unsigned-ipa
+          path: Righty-ios-unsigned.ipa
           retention-days: 14
